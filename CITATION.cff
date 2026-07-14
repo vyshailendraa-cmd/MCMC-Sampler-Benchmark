@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Benchmarking Ensemble Markov Chain Monte Carlo and Nested Sampling for Simulated Keplerian Orbit Reconstruction"
+message: "If you use this repository, please cite it."
+type: software
+authors:
+  - family-names: Azryl
+    given-names: Vyshailendra
+date-released: 2026-07-14
+license: MIT
